@@ -6,6 +6,8 @@ cincuenta estrellas que guardan «te amo» en cincuenta idiomas y un final cinem
 Construida con **React + TypeScript + Vite + Tailwind CSS + Three.js / React Three Fiber + Framer Motion**.
 Todo el universo se genera por código (partículas, shaders y formas), sin imágenes de fondo.
 
+**En vivo:** https://motye2011.github.io/galaxy/
+
 ---
 
 ## Cómo arrancar
@@ -18,6 +20,17 @@ npm run preview   # sirve la build
 ```
 
 > Requiere Node 18 o superior.
+
+---
+
+## Publicación
+
+El sitio se publica solo en GitHub Pages con el workflow `.github/workflows/deploy.yml`:
+cada push a `main` compila con `BASE_PATH=/galaxy/` y sube `dist/`.
+
+Para que la URL sea `.../galaxy/`, Vite recibe la base por la variable `BASE_PATH`
+(por defecto `/`, para local). Si cambias el nombre del repo, actualiza esa variable
+en el workflow.
 
 ---
 
